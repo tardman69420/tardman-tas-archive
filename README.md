@@ -12,3 +12,7 @@ The NSMBW 2 Player 100% TAS uses Dolphin 2609b for intro.dtm only, every other m
 As for the controllers, both controllers are just sideways remotes without any extensions whatsoever.
 
 As if it isnt already obvious, this run uses the US version (Rev 2), in case if that helps.
+
+### Other NSMBW TASes
+
+The Any% No 8-7 wip and Any% 3 player WIP are on 2609b, with all remotes being sideways and no extensions. Done on the same version as the 100% 2 Player TAS.
