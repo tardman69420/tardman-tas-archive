@@ -1,2 +1,14 @@
-# tardman-tas-archive
+# Tardman TAS Archive
 This is where I store my tas files for various games such as NSMBW.
+
+I'll add more information to this as more projects get made in the future.
+
+## Emulator versions.
+
+### NSMBW 100% 2 Player
+
+The NSMBW 2 Player 100% TAS uses Dolphin 2609b for intro.dtm only, every other movie uses Dolphin 2606a instead. the save data found in the misc folder is for intro.dtm to prevent desync.
+
+As for the controllers, both controllers are just sideways remotes without any extensions whatsoever.
+
+As if it isnt already obvious, this run uses the US version (Rev 2), in case if that helps.
