@@ -26,3 +26,5 @@ As if it isnt already obvious, this run uses the US version (Rev 2), in case if 
 ### Other NSMBW TASes
 
 The Any% No 8-7 wip and Any% 3 player WIP are on 2609b, with all remotes being sideways and no extensions. Done on the same version as the 100% 2 Player TAS.
+
+Any% 9-1 (cheat codes) is also done on 2609b, which I list the cheat codes used in the YT upload. Again one remote sideways with no extensions. USA Rev 2.
